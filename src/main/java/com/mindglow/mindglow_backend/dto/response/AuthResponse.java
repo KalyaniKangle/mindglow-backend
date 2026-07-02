@@ -1,0 +1,21 @@
+package com.mindglow.mindglow_backend.dto.response;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@Builder
+@AllArgsConstructor
+public class AuthResponse {
+	
+	private String token;
+	private String tokenType;
+	private Long userId;
+	private String name;
+	private String email;
+	private Boolean profileComplete;
+
+}

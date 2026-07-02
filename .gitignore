@@ -1,0 +1,35 @@
+# =============================================
+# MindGlow - Git Ignore Configuration
+# =============================================
+
+# CRITICAL - Never push these to GitHub
+# Contains database password and API keys
+src/main/resources/application.properties
+
+# Maven build files
+target/
+*.class
+*.jar
+*.war
+
+# Eclipse IDE files
+.settings/
+.classpath
+.project
+*.iml
+.eclipse/
+.idea/
+
+# Spring Boot
+spring-shell.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
